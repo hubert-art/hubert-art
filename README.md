@@ -1,142 +1,134 @@
 <div align="center">
 
-# Hi, I'm Hubert Lubula
+![Hubert Lubula: software, design and systems](assets/banners/hubert-profile.svg)
 
-### Software Engineering Student, I do Front-End, UI/UX Designer and project management.
+# Hubert Lubula
 
-*"Building digital experiences that solve real-world problems."*
+**Software Engineering student · Full-stack development · Creative technology**
 
----
+Building useful digital products through engineering, design, and a close understanding of the people who use them.
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&pause=1000&color=3B82F6&center=true&vCenter=true&width=700&lines=Software+Engineering+Student;React+%7C+TypeScript+Developer;Java;UI%2FUX+Designer;Building+Technology+for+Africa" />
+[Explore my work](#featured-projects) · [See my research interests](#research--innovation) · [Get in touch](#connect-with-me)
 
 </div>
 
----
+## About me
 
-#  About Me
+I study Software Engineering at **United States International University – Africa** in Nairobi, Kenya. My background in the Democratic Republic of the Congo shapes many of the problems I want to work on, especially cultural preservation, education, and access to digital services.
 
-I'm a Software Engineering student passionate about creating modern, intuitive, and impactful digital products.
+I work across interfaces, APIs, data models, and product design. I like taking an idea from a rough brief to a usable application, with attention to how its parts fit together and how a team can maintain it. My projects range from student tools to educational and cultural platforms; I am still learning how to design larger systems well.
 
-I enjoy turning ideas into beautiful interfaces while building solid software architectures behind them.
+## What I do
 
-Currently, I'm expanding my skills in:
+- **Software engineering:** turn product requirements into organized, maintainable features and services.
+- **Web and mobile:** build responsive interfaces and connect them to APIs and persistent data; explore mobile development with React Native.
+- **Product design:** shape flows, prototypes, and visual systems around clear user needs.
+- **Creative technology:** work with Blender, 3D imagery, visual communication, and video.
+- **Team coordination:** organize issues, documentation, and implementation across collaborative projects.
 
-* React
-* TypeScript and Javascript
-* Java
-*  PostgreSQL
-*  UI/UX Design
-*  Cloud Technologies
-*  C, C# and C++
-*  HTML and CSS
+## Technical skills & technologies
 
----
+These groups describe my current work and study, rather than a claim of equal expertise in every tool.
 
-# Tech Stack
+**Languages and web foundations**
 
-### Languages
+<img src="assets/icons/languages/javascript.svg" width="20" height="20" alt="JavaScript logo" /> JavaScript ·
+<img src="assets/icons/languages/typescript.svg" width="20" height="20" alt="TypeScript logo" /> TypeScript ·
+<img src="assets/icons/frontend/html5.svg" width="20" height="20" alt="HTML5 logo" /> HTML ·
+<img src="assets/icons/frontend/css3.svg" width="20" height="20" alt="CSS3 logo" /> CSS ·
+<img src="assets/icons/languages/java.svg" width="20" height="20" alt="Java logo" /> Java
 
-![JavaScript](https://img.shields.io/badge/JavaScript-black?style=for-the-badge\&logo=javascript)
+**Frontend and interfaces**
 
-![TypeScript](https://img.shields.io/badge/TypeScript-black?style=for-the-badge\&logo=typescript)
+<img src="assets/icons/frontend/react.svg" width="20" height="20" alt="React logo" /> React ·
+<img src="assets/icons/frontend/vitejs.svg" width="20" height="20" alt="Vite logo" /> Vite ·
+<img src="assets/icons/frontend/tailwindcss.svg" width="20" height="20" alt="Tailwind CSS logo" /> Tailwind CSS · React Router · SCSS · shadcn/ui · Radix UI · Framer Motion · Recharts
 
-![HTML5](https://img.shields.io/badge/HTML5-black?style=for-the-badge\&logo=html5)
+**Backend and data**
 
-![CSS3](https://img.shields.io/badge/CSS3-black?style=for-the-badge\&logo=css3)
+<img src="assets/icons/backend/nodejs.svg" width="20" height="20" alt="Node.js logo" /> Node.js ·
+<img src="assets/icons/backend/nestjs.svg" width="20" height="20" alt="NestJS logo" /> NestJS · Express · REST APIs ·
+<img src="assets/icons/databases/postgresql.svg" width="20" height="20" alt="PostgreSQL logo" /> PostgreSQL ·
+<img src="assets/icons/databases/mysql.svg" width="20" height="20" alt="MySQL logo" /> MySQL ·
+Prisma · TypeORM · Supabase
 
----
+**Used in academic and other projects**
 
-### Frameworks
+<img src="assets/icons/languages/python.svg" width="20" height="20" alt="Python logo" /> Python ·
+<img src="assets/icons/backend/fastapi.svg" width="20" height="20" alt="FastAPI logo" /> FastAPI ·
+<img src="assets/icons/databases/sqlite.svg" width="20" height="20" alt="SQLite logo" /> SQLite ·
+<img src="assets/icons/languages/c.svg" width="20" height="20" alt="C logo" /> C ·
+<img src="assets/icons/languages/cplusplus.svg" width="20" height="20" alt="C++ logo" /> C++
 
-![React](https://img.shields.io/badge/React-black?style=for-the-badge\&logo=react)
+**Design, delivery, and collaboration**
 
-![Vite](https://img.shields.io/badge/Vite-black?style=for-the-badge\&logo=vite)
+<img src="assets/icons/tools/figma.svg" width="20" height="20" alt="Figma logo" /> Figma ·
+<img src="assets/icons/tools/blender.svg" width="20" height="20" alt="Blender logo" /> Blender ·
+<img src="assets/icons/tools/git.svg" width="20" height="20" alt="Git logo" /> Git · GitHub · GitHub Issues and Projects · Postman · VS Code · Trello · Slack
 
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-black?style=for-the-badge\&logo=tailwindcss)
+**Growing into:** React Native / Expo, Docker, GitHub Actions, cloud infrastructure, application security, and larger system design. Tools listed here are areas of practice and learning, not claims of advanced proficiency.
 
-![NestJS](https://img.shields.io/badge/NestJS-black?style=for-the-badge\&logo=nestjs)
+## Featured projects
 
----
+### HERITIA · The Memory Game
 
-### Databases
+![HERITIA project identity graphic](assets/projects/heritia/heritia-concept.svg)
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-black?style=for-the-badge\&logo=postgresql)
+**An educational and cultural platform for exploring and passing on the heritage of the Democratic Republic of the Congo.** I founded HERITIA and work on its development and technical coordination. Its planned experience connects storytelling, cultural exploration, quizzes, and institutional participation.
 
-![MySQL](https://img.shields.io/badge/MySQL-black?style=for-the-badge\&logo=mysql)
+The project is **in development**. Its Web, Admin, API, and documentation components are being developed as a connected system, with PostgreSQL and Prisma in the data layer. Interactive experiences and broader institutional features describe the product direction; they are not presented here as completed releases. Public project links and application screenshots can be added when they are available.
 
-![Supabase](https://img.shields.io/badge/Supabase-black?style=for-the-badge\&logo=supabase)
+### MoneyMind Student · Student finance
 
----
+<img src="assets/projects/moneymind/dashboard.png" width="700" alt="MoneyMind Student dashboard with balance, income, expenses, savings, and transactions" />
 
-### Design & Tools
+A student-focused finance application for tracking transactions and understanding income, expenses, and savings through a readable dashboard. **My focus:** interface design and frontend development. **Built with:** React, Vite, React Router, Recharts, and Tailwind CSS. **Status:** project repository available; the image above is from my portfolio.
 
-![Figma](https://img.shields.io/badge/Figma-black?style=for-the-badge\&logo=figma)
+[View the MoneyMind Student repository](https://github.com/hubert-art/MoneyMindStudent)
 
-![Blender](https://img.shields.io/badge/Blender-black?style=for-the-badge\&logo=blender)
+### BuyIn · Marketplace experience
 
-![Git](https://img.shields.io/badge/Git-black?style=for-the-badge\&logo=git)
+<img src="assets/projects/buyin/welcome.jpg" width="700" alt="BuyIn welcome screen with account creation and sign-in options, from Hubert's portfolio" />
 
-![GitHub](https://img.shields.io/badge/GitHub-black?style=for-the-badge\&logo=github)
+An e-commerce and marketplace project focused on product discovery and the buying experience. **My focus:** frontend work and shopping flows. **Technologies documented in my portfolio:** React, TypeScript, Vite, and CSS. **Status:** portfolio project; a public source repository was not available to verify at the time of writing.
 
-![VS Code](https://img.shields.io/badge/VS_Code-black?style=for-the-badge\&logo=visualstudiocode)
+[See the portfolio repository containing BuyIn work](https://github.com/hubert-art/hub.objct-My-Portfolio)
 
----
+**More work:** [SchoolHub LMS](https://github.com/hubert-art/SCHOOLHUB) is an academic desktop learning management project using Python, Tkinter, and SQLite. [CulturalFoodDay](https://github.com/hubert-art/CulturalFoodDay) explores online food ordering for cultural events. I am also developing ideas for **ComsTrack** (community service organization) and **Campus Advisor** (guidance for students exploring universities in East Africa); no public repository is linked for those projects yet.
 
-#  Featured Projects
+## Research & innovation
 
-### 🇨🇩 Congo Interactive Platform
+My current academic research topic is **“Evaluation of an Adaptive Offline-First Architecture for Software Systems in Low-Connectivity Environments: A Case Study of the Democratic Republic of Congo.”** I am exploring local data persistence, synchronization, and software behavior when connectivity is unreliable. This is research in progress; I have not published results from it.
 
-An immersive educational platform preserving and sharing the history, cultures, and heritage of the Democratic Republic of the Congo through storytelling, interactive timelines, quizzes, achievements, and AI-powered exploration.
+I also want to learn more about AI, machine learning, data engineering, distributed systems, and technology that works well in underserved communities.
 
----
+## How I work
 
-###  MoneyMind Student
+I aim for software that people can understand and use, and that collaborators can maintain. In practice, that means defining the problem, designing a clear flow, organizing the implementation, testing its behavior, and documenting the decisions that matter.
 
-A modern finance application helping students manage their income, expenses, savings, and financial goals with intuitive dashboards.
+**My workflow:** research → plan → design → build → test → deploy → iterate. I use Git branches, issues, pull requests, API testing, and project documentation to coordinate work. I am developing my practice in containerization and CI/CD.
 
----
+## GitHub activity
 
-### BuyIn
+Browse my [public repositories](https://github.com/hubert-art?tab=repositories) and [contribution activity](https://github.com/hubert-art) for an up-to-date view of my work.
 
-A modern marketplace allowing users to discover, sell, and purchase products through a clean shopping experience.
+## Beyond engineering
 
----
+My creative work includes 3D modeling, animation, graphic design, video production, and digital product design. I speak **French** and **English** fluently, **Spanish** at an intermediate level, and **basic German**. Culture, education, and entrepreneurship continue to influence what I build.
 
-#  Currently Learning
+## Professional vision
 
-* Software Architecture
-* System Design
-* Artificial Intelligence
-* Cloud Computing
-* DevOps
----
+I want to become an engineer who can move between product thinking, interface design, data, and system architecture. Over time, I hope to contribute to open source and build reliable tools that respond to educational, cultural, and economic needs in Africa.
 
-# 2026 Goals
+## Connect with me
 
-* Build impactful products for Africa 
-* Become a Full-Stack Software Engineer
-* Master System Design
-* Contribute to Open Source
-* Launch innovative startups
-
----
-
-#  GitHub Stats
-
-
----
-
-#  Quote
-
-> "Technology becomes meaningful when it empowers people."
+[GitHub](https://github.com/hubert-art) · [Portfolio source](https://github.com/hubert-art/hub.objct-My-Portfolio) · [Email](mailto:lubulahubert@gmail.com)
 
 ---
 
 <div align="center">
 
-### Thanks for visiting my profile!
-
-If you like my work, don't forget to star my repositories!
+*Engineering with purpose. Designing with intention. Building for impact.*<br>
+Hubert Lubula
 
 </div>
