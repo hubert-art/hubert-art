@@ -1,7 +1,3 @@
-<div align="center">
-
-![Hubert Lubula: software, design and systems](assets/banners/hubert-profile.svg)
-
 # Hubert Lubula
 
 **Software Engineering student · Full-stack development · Creative technology**
@@ -9,8 +5,6 @@
 Building useful digital products through engineering, design, and a close understanding of the people who use them.
 
 [Explore my work](#featured-projects) · [See my research interests](#research--innovation) · [Get in touch](#connect-with-me)
-
-</div>
 
 ## About me
 
@@ -72,29 +66,28 @@ Prisma · TypeORM · Supabase
 
 ### HERITIA · The Memory Game
 
-![HERITIA project identity graphic](assets/projects/heritia/heritia-concept.svg)
-
 **An educational and cultural platform for exploring and passing on the heritage of the Democratic Republic of the Congo.** I founded HERITIA and work on its development and technical coordination. Its planned experience connects storytelling, cultural exploration, quizzes, and institutional participation.
 
-The project is **in development**. Its Web, Admin, API, and documentation components are being developed as a connected system, with PostgreSQL and Prisma in the data layer. Interactive experiences and broader institutional features describe the product direction; they are not presented here as completed releases. Public project links and application screenshots can be added when they are available.
+The project is **in development**. Its Web, Admin, API, and documentation components are being developed as a connected system, with PostgreSQL and Prisma in the data layer. Interactive experiences and broader institutional features describe the product direction; they are not presented here as completed releases.
 
 ### MoneyMind Student · Student finance
 
-<img src="assets/projects/moneymind/dashboard.png" width="700" alt="MoneyMind Student dashboard with balance, income, expenses, savings, and transactions" />
-
-A student-focused finance application for tracking transactions and understanding income, expenses, and savings through a readable dashboard. **My focus:** interface design and frontend development. **Built with:** React, Vite, React Router, Recharts, and Tailwind CSS. **Status:** project repository available; the image above is from my portfolio.
+A student-focused finance application for tracking transactions and understanding income, expenses, and savings through a readable dashboard. **My focus:** interface design and frontend development. **Built with:** React, Vite, React Router, Recharts, and Tailwind CSS. **Status:** project repository available.
 
 [View the MoneyMind Student repository](https://github.com/hubert-art/MoneyMindStudent)
 
 ### BuyIn · Marketplace experience
 
-<img src="assets/projects/buyin/welcome.jpg" width="700" alt="BuyIn welcome screen with account creation and sign-in options, from Hubert's portfolio" />
-
 An e-commerce and marketplace project focused on product discovery and the buying experience. **My focus:** frontend work and shopping flows. **Technologies documented in my portfolio:** React, TypeScript, Vite, and CSS. **Status:** portfolio project; a public source repository was not available to verify at the time of writing.
 
 [See the portfolio repository containing BuyIn work](https://github.com/hubert-art/hub.objct-My-Portfolio)
 
-**More work:** [SchoolHub LMS](https://github.com/hubert-art/SCHOOLHUB) is an academic desktop learning management project using Python, Tkinter, and SQLite. [CulturalFoodDay](https://github.com/hubert-art/CulturalFoodDay) explores online food ordering for cultural events. I am also developing ideas for **ComsTrack** (community service organization) and **Campus Advisor** (guidance for students exploring universities in East Africa); no public repository is linked for those projects yet.
+### Other projects
+
+- **Flocon Énergie:** a website for an electrical services company, focused on presenting its services and making contact easy. My [portfolio repository](https://github.com/hubert-art/hub.objct-My-Portfolio) documents the project and its use of HTML, CSS, JavaScript, and Firebase.
+- [SchoolHub LMS](https://github.com/hubert-art/SCHOOLHUB): an academic desktop learning management project using Python, Tkinter, and SQLite.
+- [CulturalFoodDay](https://github.com/hubert-art/CulturalFoodDay): an online food ordering project for cultural events.
+- **ComsTrack** and **Campus Advisor:** projects exploring community service organization and guidance for students considering universities in East Africa. Public repositories are not linked here.
 
 ## Research & innovation
 
@@ -126,9 +119,6 @@ I want to become an engineer who can move between product thinking, interface de
 
 ---
 
-<div align="center">
+*Engineering with purpose. Designing with intention. Building for impact.*
 
-*Engineering with purpose. Designing with intention. Building for impact.*<br>
 Hubert Lubula
-
-</div>
